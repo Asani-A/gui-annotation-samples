@@ -1,0 +1,49 @@
+[
+    {
+    "step": 1,
+    "action": "navigate_view",
+    "target": "Home directory",
+    "method": "default_view",
+    "screenshot": "step_02_home_view.png"
+  },
+  {
+    "step": 2,
+    "action": "create_folder",
+    "target": "annotation_test",
+    "method": "context_menu",
+    "screenshot": "step_03_folder_created.png"
+  },
+  {
+    "step": 3,
+    "action": "open_folder",
+    "target": "annotation_test",
+    "method": "double_click",
+    "screenshot": "step_04_folder_open.png"
+  },
+  {
+    "step": 4,
+    "action": "launch_application",
+    "target": "LibreOffice Writer",
+    "method": "app_launcher",
+    "screenshot": "step_05_writer_open.png"
+  },
+  {
+    "step": 5,
+    "action": "text_entry",
+    "content": "Sample annotation document",
+    "screenshot": "step_06_text_entered.png"
+  },
+  {
+    "step": 6,
+    "action": "save_file",
+    "target_path": "~/annotation_test/sample.odt",
+    "screenshot": "step_07_file_saved.png"
+  },
+  {
+    "step": 7,
+    "action": "verify_state",
+    "observation": "File visible in directory listing",
+    "screenshot": "step_08_final_state.png"
+  }
+]
+
